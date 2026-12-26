@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "rhythm-combiner") (type "KiCad") (uri "${KIPRJMOD}/rhythm-combiner.pretty") (options "") (descr ""))
+)

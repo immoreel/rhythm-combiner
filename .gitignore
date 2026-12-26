@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# KiCad: lokale geschiedenis, back-ups en schermstand
+.history/
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+~*
